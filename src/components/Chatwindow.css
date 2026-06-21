@@ -1,0 +1,73 @@
+/* Chat window styles */
+.chatwindow {
+  width: 100%;
+  max-width: 720px;
+  margin: 16px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+.messages {
+  background: #f3f4f6;
+  padding: 12px;
+  border-radius: 10px;
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+}
+.message-wrapper {
+  display: flex;
+}
+.message-wrapper.user {
+  justify-content: flex-end;
+}
+.message-wrapper.bot {
+  justify-content: flex-start;
+}
+.button-input {
+  display: flex;
+  gap: 8px;
+}
+.button-input input[type="text"] {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: rgb(128, 128, 128);
+  outline: none;
+}
+.button-input input[type="text"]:focus {
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.08);
+  border-color: #6366f1;
+}
+.button-input button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #6366f1;
+  color: #f3efef;
+  cursor: pointer;
+}
+.button-input button:active {
+  transform: translateY(1px);
+}
+
+/* If Message component outputs a bubble with `.bubble` class, style it; otherwise these styles apply to wrappers */
+.message-wrapper .bubble {
+  max-width: 72%;
+  padding: 10px 12px;
+  border-radius: 12px;
+}
+.message-wrapper.user .bubble {
+  background: #4f46e5;
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+.message-wrapper.bot .bubble {
+  background: #ffffff;
+  color: #0f172a;
+  border-bottom-left-radius: 4px;
+}
